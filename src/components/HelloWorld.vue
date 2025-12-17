@@ -1,12 +1,12 @@
 <template>
-  <!-- Preloader -->
+  
   <div v-if="loading" class="preloader">
     <div class="spinner"></div>
   </div>
 
-  <!-- Main Content -->
+  
   <div v-else class="app">
-    <!-- Navbar -->
+    
     <nav class="navbar">
       <div class="logo">MyPortfolio</div>
       <ul class="nav-links">
@@ -17,9 +17,9 @@
       </ul>
     </nav>
 
-    <!-- Hero Section -->
+    
     <section class="hero">
-      <!-- HOME -->
+      
       <div v-if="activeSection === 'home'" class="fade-in">
         <h1>Hi, I’m <span class="highlight">AROGA ANDRE AVELLIN JUNIOR</span></h1>
         <p class="tagline">Software Engineer • Web & Mobile Developer</p>
@@ -33,7 +33,7 @@
         </div>
       </div>
 
-      <!-- PROJECTS -->
+      
       <div v-if="activeSection === 'projects'" class="fade-in">
         <h2>Projects</h2>
         <div class="grid">
@@ -58,7 +58,7 @@
         </div>
       </div>
 
-      <!-- CONTACT -->
+      
       <div v-if="activeSection === 'contact'" class="fade-in">
         <h2>Contact Me</h2>
         <form @submit.prevent="submitForm" class="contact-form">
@@ -157,7 +157,7 @@ export default {
 </script>
 
 <style>
-/* RESET */
+
 * {
   margin: 0;
   padding: 0;
@@ -165,7 +165,7 @@ export default {
   font-family: "Segoe UI", sans-serif;
 }
 
-/* PRELOADER */
+
 .preloader {
   height: 100vh;
   display: flex;
@@ -181,7 +181,6 @@ export default {
   animation: spin 1s linear infinite;
 }
 
-/* NAVBAR */
 .navbar {
   position: fixed;
   top: 0;
@@ -206,7 +205,7 @@ export default {
   color: #42b883;
 }
 
-/* HERO */
+
 .hero {
   min-height: 100vh;
   padding-top: 120px;
@@ -219,7 +218,7 @@ export default {
   color: #42b883;
 }
 
-/* SKILLS */
+
 .skills {
   display: flex;
   justify-content: center;
@@ -231,7 +230,7 @@ export default {
   animation: bounce 2s infinite;
 }
 
-/* GRID & CARDS */
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -256,7 +255,7 @@ export default {
   border-radius: 50%;
 }
 
-/* FORM */
+
 .contact-form {
   max-width: 400px;
   margin: auto;
@@ -275,7 +274,7 @@ export default {
   cursor: pointer;
 }
 
-/* FEEDBACK */
+
 .error {
   color: red;
 }
@@ -283,7 +282,7 @@ export default {
   color: green;
 }
 
-/* ANIMATIONS */
+
 .fade-in {
   animation: fade 0.6s ease-in;
 }
